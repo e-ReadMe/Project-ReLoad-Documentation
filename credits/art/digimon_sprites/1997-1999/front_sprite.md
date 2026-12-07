@@ -7,9 +7,9 @@ Everyone who has worked on this part of the project
 
 [Botamon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/botamon/anim_front.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Bubbmon
+[Bubbmon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bubbmon/anim_front.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Choromon
+[Choromon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/choromon/anim_front.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
 Mokumon
 
