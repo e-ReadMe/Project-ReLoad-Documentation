@@ -1,9 +1,10 @@
 **Master Credit List**
+
 LouLilie - https://digi-lov.tumblr.com
 **Specific Credit List**
 
 //Stage 1 -----------------
-Botamon        LouLilie
+Botamon        [LouLilie](https://digi-lov.tumblr.com)
 Bubbmon        LouLilie
 Choromon       LouLilie
 Mokumon        LouLilie
