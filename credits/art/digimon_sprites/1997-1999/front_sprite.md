@@ -5,15 +5,15 @@ Everyone who has worked on this part of the project
 
 //Stage 1 -----------------
 
-[Botamon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/botamon/anim_front.png)  - [Loulilie](https://digi-lov.tumblr.com)
+Botamon - ![Botamon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/botamon/anim_front.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-[Bubbmon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bubbmon/anim_front.png)  - [Loulilie](https://digi-lov.tumblr.com)
+Bubbmon - ![Bubbmon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bubbmon/anim_front.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-[Choromon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/choromon/anim_front.png)  - [Loulilie](https://digi-lov.tumblr.com)
+Choromon - ![Choromon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/choromon/anim_front.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Mokumon
+Mokumon - ![Mokumon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mokumon/anim_front.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Nyokimon
+Nyokimon - ![Nyokimon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/nyokimon/anim_front.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
 Pitchmon
 
