@@ -1,0 +1,1 @@
+in the original Digimon world games, you can recruit Digimon to rejoin the city, and they might open new businesses when they arrive. this can be replicated in pokeemerald, by modifying the overworld. its a bit 
