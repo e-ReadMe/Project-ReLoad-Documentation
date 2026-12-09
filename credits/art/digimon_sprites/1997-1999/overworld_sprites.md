@@ -1,499 +1,505 @@
-# master credits
+# Master Credits list
+Everyone who has worked on this part of the project
 
-## specific credits
+- Loulilie - (https://digi-lov.tumblr.com)
+
 //Stage 1 -----------------
-Botamon
 
-Bubbmon
+Botamon - ![Botamon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/botamon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Choromon
+Bubbmon - ![Bubbmon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bubbmon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Mokumon
+Choromon - ![Choromon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/choromon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Nyokimon
+Mokumon - ![Mokumon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mokumon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Pitchmon
+Nyokimon - ![Nyokimon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/nyokimon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Poyomon
+Pitchmon - ![Pitchmon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pitchmon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Punimon
+Poyomon - ![Poyomon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/poyomon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Yukimibotamon
+Punimon - ![Punimon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/punimon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Yuramon
+Yukimibotamon - ![Yukimibotamon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/yukimibotamon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Zurumon
+Yuramon - ![yuramon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/yuramon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
+
+Zurumon - ![zurumon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/zurumon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
 //stage 2 -----------------
-Caprimon
 
-Kodokugumon
+Caprimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/caprimon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Koromon
+Kodokugumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kodokugumon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Mochimon
+Koromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/koromon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Nyaromon
+Mochimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mochimon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Pagumon
+Nyaromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/nyaromon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Petitmeramon
+Pagumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pagumon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Pukamon
+Petitmeramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/petitmeramon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Pyokomon
+Pukamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pukamon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Tanemon
+Pyokomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pyokomon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Tokomon
+Tanemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tanemon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Tsunomon
+Tokomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tokomon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
+
+Tsunomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tsunomon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
 //stage 3 -----------------
-Agumon
 
-Yukiagumon
+Agumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/agumon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Bakumon
+Yukiagumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/yukiagumon/overworld.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Betamon
+Bakumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bakumon/overworld.png)  - 
 
-Modokibetamon
+Betamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/betamon/overworld.png)  - 
 
-Candmon
+Modokibetamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/modokibetamon/overworld.png)  - 
 
-Chuumon
+Candmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/candmon/overworld.png)  - 
 
-Elecmon
+Chuumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/chuumon/overworld.png)  - 
 
-Floramon
+Elecmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/elecmon/overworld.png)  - 
 
-Gabumon
+Floramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/floramon/overworld.png)  - 
 
-Psychemon
+Gabumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gabumon/overworld.png)  - 
 
-Ganimon
+Psychemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/psychemon/overworld.png)  - 
 
-Gazimon
+Ganimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/ganimon/overworld.png)  - 
 
-Gizamon
+Gazimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gazimon/overworld.png)  - 
 
-Goblimon
+Gizamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gizamon/overworld.png)  - 
 
-Shamamon
+Goblimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/goblimon/overworld.png)  - 
 
-Snowgoblimon
+Shamamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/shamamon/overworld.png)  - 
 
-Gomamon
+Snowgoblimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/snowgoblimon/overworld.png)  - 
 
-Gotsumon
+Gomamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gomamon/overworld.png)  - 
 
-Hagurumon
+Gotsumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gotsumon/overworld.png)  - 
 
-Kokuwamon
+Hagurumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/hagurumon/overworld.png)  - 
 
-Kunemon
+Kokuwamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kokuwamon/overworld.png)  - 
 
-Dokunemon
+Kunemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kunemon/overworld.png)  - 
 
-Mushmon
+Dokunemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/dokunemon/overworld.png)  - 
 
-Otamamon
+Mushmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mushmon/overworld.png)  - 
 
-Palmon
+Otamamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/otamamon/overworld.png)  - 
 
-Alraumon
+Palmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/palmon/overworld.png)  - 
 
-Patamon
+Alraumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/alraumon/overworld.png)  - 
 
-Tsukaimon
+Patamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/patamon/overworld.png)  - 
 
-Penmon
+Tsukaimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tsukaimon/overworld.png)  - 
 
-Muchomon
+Penmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/penmon/overworld.png)  - 
 
-Picodevimon
+Muchomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/muchomon/overworld.png)  - 
 
-Piyomon
+Picodevimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/picodevimon/overworld.png)  - 
 
-Plotmon
+Piyomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/piyomon/overworld.png)  - 
 
-Shakomon
+Plotmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/plotmon/overworld.png)  - 
 
-Tentomon
+Shakomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/shakomon/overworld.png)  - 
 
-Toyagumon
+Tentomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tentomon/overworld.png)  - 
 
-Clearagumon
+Toyagumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/toyagumon/overworld.png)  - 
 
-Bun
+Clearagumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/clearagumon/overworld.png)  - 
+
+Bun - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bun/overworld.png)  - 
+
 //stage 4 -------------------------------
-Airdramon
 
-Angemon
+Airdramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/airdramon/overworld.png)  - 
 
-Pidmon
+Angemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/angemon/overworld.png)  - 
 
-Bakemon
+Pidmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pidmon/overworld.png)  - 
 
-Soulmon
+Bakemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bakemon/overworld.png)  - 
 
-Birdramon
+Soulmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/soulmon/overworld.png)  - 
 
-Saberdramon
+Birdramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/birdramon/overworld.png)  - 
 
-Centarumon
+Saberdramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/saberdramon/overworld.png)  - 
 
-Clockmon
+Centarumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/centarumon/overworld.png)  - 
 
-Coelamon
+Clockmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/clockmon/overworld.png)  - 
 
-Cyclomon
+Coelamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/coelamon/overworld.png)  - 
 
-Darktyrannomon
+Cyclomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/cyclomon/overworld.png)  - 
 
-Deltamon
+Darktyrannomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/darktyrannomon/overworld.png)  - 
 
-Devidramon
+Deltamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/deltamon/overworld.png)  - 
 
-Devimon
+Devidramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/devidramon/overworld.png)  - 
 
-Icedevimon
+Devimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/devimon/overworld.png)  - 
 
-Dokugumon
+Icedevimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/icedevimon/overworld.png)  - 
 
-Drimogemon
+Dokugumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/dokugumon/overworld.png)  - 
 
-Nisedrimogemon
+Drimogemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/drimogemon/overworld.png)  - 
 
-Ebidramon
+Nisedrimogemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/nisedrimogemon/overworld.png)  - 
 
-Evilmon
+Ebidramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/ebidramon/overworld.png)  - 
 
-Flarelizarmon
+Evilmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/evilmon/overworld.png)  - 
 
-Darklizarmon
+Flarelizarmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/flarelizarmon/overworld.png)  - 
 
-Flymon
+Darklizarmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/darklizarmon/overworld.png)  - 
 
-Garurumon
+Flymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/flymon/overworld.png)  - 
 
-Gururumon
+Garurumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/garurumon/overworld.png)  - 
 
-Gekomon
+Gururumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gururumon/overworld.png)  - 
 
-Gesomon
+Gekomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gekomon/overworld.png)  - 
 
-Gokimon
+Gesomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gesomon/overworld.png)  - 
 
-Golemon
+Gokimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gokimon/overworld.png)  - 
 
-Gorimon
+Golemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/golemon/overworld.png)  - 
 
-Greymon
+Gorimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gorimon/overworld.png)  - 
 
-Guardromon
+Greymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/greymon/overworld.png)  - 
 
-Hanumon
+Guardromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/guardromon/overworld.png)  - 
 
-Icemon
+Hanumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/hanumon/overworld.png)  - 
 
-Igamon
+Icemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/icemon/overworld.png)  - 
 
-Ikkakumon
+Igamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/igamon/overworld.png)  - 
 
-Kabuterimon
+Ikkakumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/ikkakumon/overworld.png)  - 
 
-Karatukinumemon
+Kabuterimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kabuterimon/overworld.png)  - 
 
-Kiwimon
+Karatukinumemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/karatukinumemon/overworld.png)  - 
 
-Kokatorimon
+Kiwimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kiwimon/overworld.png)  - 
 
-Akatorimon
+Kokatorimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kokatorimon/overworld.png)  - 
 
-Kuwagamon
+Akatorimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/akatorimon/overworld.png)  - 
 
-Leomon
+Kuwagamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kuwagamon/overworld.png)  - 
 
-Mechanorimon
+Leomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/leomon/overworld.png)  - 
 
-Meramon
+Mechanorimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mechanorimon/overworld.png)  - 
 
-Minotaurmon
+Meramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/meramon/overworld.png)  - 
 
-Mojyamon
+Minotaurmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/minotaurmon/overworld.png)  - 
 
-Junglemojyamon
+Mojyamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mojyamon/overworld.png)  - 
 
-Mon
-ochromon
+Junglemojyamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/junglemojyamon/overworld.png)  - 
 
-Musyamon
+Monochromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/monochromon/overworld.png)  - 
 
-Nanimon
+Musyamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/musyamon/overworld.png)  - 
 
-Numemon
+Nanimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/nanimon/overworld.png)  - 
 
-Geremon
+Numemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/numemon/overworld.png)  - 
 
-Octomon
+Geremon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/geremon/overworld.png)  - 
 
-Ogremon
+Octomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/octomon/overworld.png)  - 
 
-Fugamon
+Ogremon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/ogremon/overworld.png)  - 
 
-Hyogamon
+Fugamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/fugamon/overworld.png)  - 
 
-Raremon
+Hyogamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/hyogamon/overworld.png)  - 
 
-Revolmon
+Raremon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/raremon/overworld.png)  - 
 
-Rukamon
+Revolmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/revolmon/overworld.png)  - 
 
-Seadramon
+Rukamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/rukamon/overworld.png)  - 
 
-Shellmon
+Seadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/seadramon/overworld.png)  - 
 
-Morishellmon
+Shellmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/shellmon/overworld.png)  - 
 
-Snimon
+Morishellmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/moreishellmon/overworld.png)  - 
 
-Starmon
+Snimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/snimon/overworld.png)  - 
 
-Sukamon
+Starmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/starmon/overworld.png)  - 
 
-Platinumsukamon
+Sukamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/sukamon/overworld.png)  - 
 
-Tailmon
+Platinumsukamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/platinumsukamon/overworld.png)  - 
 
-Tankmon
+Tailmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tailmon/overworld.png)  - 
 
-Thunderballmon
+Tankmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tankmon/overworld.png)  - 
 
-Togemon
+Thunderballmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/thunderballmon/overworld.png)  - 
 
-Tortomon
+Togemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/togemon/overworld.png)  - 
 
-Tuskmon
+Tortomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tortomon/overworld.png)  - 
 
-Tyrannomon
+Tuskmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tuskmon/overworld.png)  - 
 
-Unimon
+Tyrannomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tyrannomon/overworld.png)  - 
 
-Shimaunimon
+Unimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/unimon/overworld.png)  - 
 
-Veedramon
+Shimaunimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/shimaunimon/overworld.png)  - 
 
-Vegimon
+Veedramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/veedramon/overworld.png)  - 
 
-Zassoumon
+Vegimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/vegimon/overworld.png)  - 
 
-Redvegimon
+Zassoumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/zassoumon/overworld.png)  - 
 
-Whamon
-_adult
-Wizarmon
+Redvegimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/redvegimon/overworld.png)  - 
 
-Woodmon
+Whamon_adult - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/whamon_adult/overworld.png)  - 
 
-Yanmamon
+Wizarmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/wizarmon/overworld.png)  - 
 
-Sandyanmamon
+Woodmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/woodmon/overworld.png)  - 
 
-Yukidarumon
+Yanmamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/yanmamon/overworld.png)  - 
 
-Tsuchidarumon
+Sandyanmamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/sandyanmamon/overworld.png)  - 
+
+Yukidarumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/yukidarumon/overworld.png)  - 
+
+Tsuchidarumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tsuchidarumon/overworld.png)  - 
 
 //stage 5 ------------------------------------------
-Aeroveedramon
 
-Andromon
+Aeroveedramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/aeroveedramon/overworld.png)  - 
 
-Angewomon
+Andromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/andromon/overworld.png)  - 
 
-Anomalocarimon
+Angewomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/angewomon/overworld.png)  - 
 
-Asuramon
+Anomalocarimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/anomalocarimon/overworld.png)  - 
 
-Atlurkabuterimon
-r
-Atlurkabuterimon
-b
-Bigmamemon
+Asuramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/asuramon/overworld.png)  - 
 
-Blossomon
+Atlurkabuterimon_r - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/atlurkabuterimon_r/overworld.png)  - 
 
-Bluemeramon
+Atlurkabuterimon_b - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/atlurkabuterimon_b/overworld.png)  - 
 
-Brachimon
+Bigmamemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bigmamemon/overworld.png)  - 
 
-Chimairamon
+Blossomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/blossomon/overworld.png)  - 
 
-Cyberdramon
+Bluemeramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bluemeramon/overworld.png)  - 
 
-Dagomon
+Brachimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/brachimon/overworld.png)  - 
 
-Deathmeramon
+Chimairamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/chimairamon/overworld.png)  - 
 
-Delumon
+Cyberdramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/cyberdramon/overworld.png)  - 
 
-Digitamamon
+Dagomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/dagomon/overworld.png)  - 
 
-Etemon
+Deathmeramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/deathmeramon/overworld.png)  - 
 
-Extyrannomon
+Delumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/delumon/overworld.png)  - 
 
-Garudamon
+Digitamamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/digitamamon/overworld.png)  - 
 
-Gerbemon
+Etemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/etemon/overworld.png)  - 
 
-Gigadramon
+Extyrannomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/extyrannomon/overworld.png)  - 
 
-Giromon
+Garudamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/garudamon/overworld.png)  - 
 
-Tekkamon
+Gerbemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gerbemon/overworld.png)  - 
 
-Hangyomon
+Gigadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gigadramon/overworld.png)  - 
 
-Holyangemon
+Giromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/giromon/overworld.png)  - 
 
-Insekimon
+Tekkamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tekkamon/overworld.png)  - 
 
-Jyagamon
+Hangyomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/hangyomon/overworld.png)  - 
 
-Jyureimon
+Holyangemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/holyangemon/overworld.png)  - 
 
-Knightmon
+Insekimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/insekimon/overworld.png)  - 
 
-Ladydevimon
+Jyagamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/jyagamon/overworld.png)  - 
 
-Lilimon
+Jyureimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/jyureimon/overworld.png)  - 
 
-Mamemon
+Knightmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/knightmon/overworld.png)  - 
 
-Mammon
+Ladydevimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/ladydevimon/overworld.png)  - 
 
-Marinedevimon
+Lilimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/lilimon/overworld.png)  - 
 
-Mastertyrannomon
+Mamemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mamemon/overworld.png)  - 
 
-Megadramon
+Mammon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mammon/overworld.png)  - 
 
-Megaseadramon
+Marinedevimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/marinedevimon/overworld.png)  - 
 
-Waruseadramon
+Mastertyrannomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mastertyrannomon/overworld.png)  - 
 
-Metalgreymon
+Megadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/megadramon/overworld.png)  - 
 
-Metalgreymon
-v
-Metalmamemon
+Megaseadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/megaseadramon/overworld.png)  - 
 
-Metaltyrannomon
+Waruseadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/waruseadramon/overworld.png)  - 
 
-Mon
-zaemon
+Metalgreymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalgreymon/overworld.png)  - 
 
-Mummymon
+Metalgreymon_V - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalgreymonv/overworld.png)  - 
 
-Nanomon
+Metalmamemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalmamemon/overworld.png)  - 
 
-Okuwamon
+Metaltyrannomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metaltyrannomon/overworld.png)  - 
 
-Orochimon
+Monzaemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/monzaemon/overworld.png)  - 
 
-Panjyamon
+Mummymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mummymon/overworld.png)  - 
 
-Parrotmon
+Nanomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/nanomon/overworld.png)  - 
 
-Phantomon
+Okuwamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/okuwamon/overworld.png)  - 
 
-Piccolomon
+Orochimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/orochimon/overworld.png)  - 
 
-Pumpmon
+Panjyamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/panjyamon/overworld.png)  - 
 
-Skullgreymon
+Parrotmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/parrotmon/overworld.png)  - 
 
-Skullsatamon
+Phantomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/phantomon/overworld.png)  - 
 
-Tonosamagekomon
+Piccolomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/piccolomon/overworld.png)  - 
 
-Triceramon
+Pumpmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pumpmon/overworld.png)  - 
 
-Vadermon
+Skullgreymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/skullgreymon/overworld.png)  - 
 
-Vamdemon
+Skullsatamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/skullsatamon/overworld.png)  - 
 
-Vermilimon
+Tonosamagekomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tonosamagekomon/overworld.png)  - 
 
-Warumon
-zaemon
+Triceramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/triceramon/overworld.png)  - 
 
-Weregarurumon
+Vadermon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/vadermon/overworld.png)  - 
 
-Whamon
-_perfect
-Zudomon
+Vamdemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/vamdemon/overworld.png)  - 
+
+Vermilimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/vermilimon/overworld.png)  - 
+
+Warumonzaemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/warumonzaemon/overworld.png)  - 
+
+Weregarurumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/weregarurumon/overworld.png)  - 
+
+Whamon_perfect - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/whamon_perfect/overworld.png)  - 
+
+Zudomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/zudomon/overworld.png)  - 
 
 //stage 6 and above ----------------------------------------
-Apocalymon
 
-Babamon
+Apocalymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/apocalymon/overworld.png)  - 
 
-Boltmon
+Babamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/babamon/overworld.png)  - 
 
-Demon
+Boltmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/boltmon/overworld.png)  - 
 
-Devitamamon
+Demon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/demon/overworld.png)  - 
 
-Diablomon
+Devitamamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/devitamamon/overworld.png)  - 
 
-Goddramon
+Diablomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/diablomon/overworld.png)  - 
 
-Griffomon
+Goddramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/goddramon/overworld.png)  - 
 
-Heraklekabuterimon
+Griffomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/griffomon/overworld.png)  - 
 
-Holydramon
+Heraklekabuterimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/heraklekabuterimon/overworld.png)  - 
 
-Hououmon
+Holydramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/holydramon/overworld.png)  - 
 
-Jijimon
+Hououmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/hououmon/overworld.png)  - 
 
-Kingetemon
+Jijimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/jijimon/overworld.png)  - 
 
-Marineangemon
+Kingetemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kingetemon/overworld.png)  - 
 
-Metaletemon
+Marineangemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/marineangemon/overworld.png)  - 
 
-Metalgarurumon
+Metaletemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metaletemon/overworld.png)  - 
 
-Metalseadramon
+Metalgarurumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalgarurumon/overworld.png)  - 
 
-Millenniummon
+Metalseadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalseadramon/overworld.png)  - 
 
-Mugendramon
+Millenniummon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/millenniummon/overworld.png)  - 
 
-Omegamon
+Mugendramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mugendramon/overworld.png)  - 
 
-Piemon
+Omegamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/omegamon/overworld.png)  - 
 
-Pinocchimon
+Piemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/piemon/overworld.png)  - 
 
-Plesiomon
+Pinocchimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pinocchimon/overworld.png)  - 
 
-Pukumon
+Plesiomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/plesiomon/overworld.png)  - 
 
-Rosemon
+Pukumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pukumon/overworld.png)  - 
 
-Saberleomon
+Rosemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/rosemon/overworld.png)  - 
 
-Skullmammon
+Saberleomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/saberleomon/overworld.png)  - 
 
-Venomvamdemon
+Skullmammon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/skullmammon/overworld.png)  - 
 
-Wargreymon
+Venomvamdemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/venomvamdemon/overworld.png)  - 
 
-Zanbamon
+Wargreymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/wargreymon/overworld.png)  - 
+
+Zanbamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/zanbamon/overworld.png)  - 
 
