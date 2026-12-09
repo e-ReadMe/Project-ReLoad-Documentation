@@ -393,8 +393,8 @@ Waruseadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Proj
 
 Metalgreymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalgreymon/anim_front.png)  - 
 
-Metalgreymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalgreymon/anim_front.png)  - 
-v
+Metalgreymon_V - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalgreymonv/anim_front.png)  - 
+
 Metalmamemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalmamemon/anim_front.png)  - 
 
 Metaltyrannomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metaltyrannomon/anim_front.png)  - 
@@ -463,7 +463,7 @@ Heraklekabuterimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion
 
 Holydramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/holydramon/anim_front.png)  - 
 
-Hououmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/houmon/anim_front.png)  - 
+Hououmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/hououmon/anim_front.png)  - 
 
 Jijimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/jijimon/anim_front.png)  - 
 
@@ -495,7 +495,7 @@ Rosemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_Re
 
 Saberleomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/saberleomon/anim_front.png)  - 
 
-Skullmammon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/skullmamon/anim_front.png)  - 
+Skullmammon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/skullmammon/anim_front.png)  - 
 
 Venomvamdemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/venomvamdemon/anim_front.png)  - 
 
