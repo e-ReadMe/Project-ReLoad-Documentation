@@ -1,0 +1,194 @@
+{
+    "size": 2,
+    "columns": [
+        [
+            {
+                "name": "botamon",
+                "from": null
+            },
+            {
+                "name": "koromon",
+                "from": [
+                    [
+                        0,
+                        -1
+                    ]
+                ]
+            }
+        ],
+        [
+            {
+                "name": "bubbmon",
+                "from": null
+            },
+            {
+                "name": "mochimon",
+                "from": [
+                    [
+                        0,
+                        -1
+                    ]
+                ]
+            }
+        ],
+        [
+            {
+                "name": "snowbotamon",
+                "from": null
+            },
+            {
+                "name": "nyaromon",
+                "from": [
+                    [
+                        -1,
+                        -1
+                    ],
+                    [
+                        0,
+                        -1
+                    ]
+                ]
+            }
+        ],
+        [
+            {
+                "name": "choromon",
+                "from": null
+            },
+            {
+                "name": "caprimon",
+                "from": [
+                    [
+                        0,
+                        -1
+                    ]
+                ]
+            }
+        ],
+        [
+            {
+                "name": "mokumon",
+                "from": null
+            },
+            {
+                "name": "demimeramon",
+                "from": [
+                    [
+                        0,
+                        -1
+                    ]
+                ]
+            }
+        ],
+        [
+            {
+                "name": "yuramon",
+                "from": null
+            },
+            {
+                "name": "tanemon",
+                "from": [
+                    [
+                        0,
+                        -1
+                    ],
+                    [
+                        1,
+                        -1
+                    ]
+                ]
+            }
+        ],
+        [
+            {
+                "name": "nyokimon",
+                "from": null
+            },
+            {
+                "name": "yokomon",
+                "from": [
+                    [
+                        0,
+                        -1
+                    ]
+                ]
+            }
+        ],
+        [
+            {
+                "name": "pitchmon",
+                "from": null
+            },
+            {
+                "name": "pukamon",
+                "from": [
+                    [
+                        0,
+                        -1
+                    ]
+                ]
+            }
+        ],
+        [
+            {
+                "name": "poyomon",
+                "from": null
+            },
+            {
+                "name": "tokomon",
+                "from": [
+                    [
+                        0,
+                        -1
+                    ]
+                ]
+            }
+        ],
+        [
+            {
+                "name": "punimon",
+                "from": null
+            },
+            {
+                "name": "tsunomon",
+                "from": [
+                    [
+                        0,
+                        -1
+                    ]
+                ]
+            }
+        ],
+        [
+            {
+                "name": "zurumon",
+                "from": null
+            },
+            {
+                "name": "pagumon",
+                "from": [
+                    [
+                        0,
+                        -1
+                    ]
+                ]
+            }
+        ],
+        [
+            null,
+            {
+                "name": "kodokugumon",
+                "from": [
+                    [
+                        -1,
+                        -1
+                    ]
+                ]
+            }
+        ]
+    ],
+    "levels": [
+        "Stage 1",
+        "Stage 2"
+    ]
+}
