@@ -1,0 +1,3 @@
+- game crashes when encountering a wild digimon. most likely because of the stage 1 safari zone mode. Glitch encountered on the myboy emulator, after downloading the patch from hackdex. need to see if its repeatable on other emulators
+- the text options for the stage 1 safari zone catch mode are a bit scuffed. functionality remains. 
+- when custom eggs are present in the same box as their species (e.g. you have a botamon egg and also a botamon) then their sprites can get confused. this is an issue with the larger project and I dont know if it'll get fixed. 
