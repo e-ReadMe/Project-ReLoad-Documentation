@@ -1,500 +1,505 @@
-credits for back sprites. 
-# master list
+# Master Credits list
+Everyone who has worked on this part of the project
 
-## specific list
+- Loulilie - (https://digi-lov.tumblr.com)
+
 //Stage 1 -----------------
-Botamon
 
-Bubbmon
+Botamon - ![Botamon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/botamon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Choromon
+Bubbmon - ![Bubbmon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bubbmon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Mokumon
+Choromon - ![Choromon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/choromon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Nyokimon
+Mokumon - ![Mokumon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mokumon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Pitchmon
+Nyokimon - ![Nyokimon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/nyokimon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Poyomon
+Pitchmon - ![Pitchmon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pitchmon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Punimon
+Poyomon - ![Poyomon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/poyomon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Yukimibotamon
+Punimon - ![Punimon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/punimon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Yuramon
+Yukimibotamon - ![Yukimibotamon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/yukimibotamon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Zurumon
+Yuramon - ![yuramon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/yuramon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
+
+Zurumon - ![zurumon](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/zurumon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
 //stage 2 -----------------
-Caprimon
 
-Kodokugumon
+Caprimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/caprimon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Koromon
+Kodokugumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kodokugumon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Mochimon
+Koromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/koromon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Nyaromon
+Mochimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mochimon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Pagumon
+Nyaromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/nyaromon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Petitmeramon
+Pagumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pagumon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Pukamon
+Petitmeramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/petitmeramon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Pyokomon
+Pukamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pukamon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Tanemon
+Pyokomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pyokomon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Tokomon
+Tanemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tanemon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Tsunomon
+Tokomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tokomon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
+
+Tsunomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tsunomon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
 //stage 3 -----------------
-Agumon
 
-Yukiagumon
+Agumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/agumon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Bakumon
+Yukiagumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/yukiagumon/back.png)  - [Loulilie](https://digi-lov.tumblr.com)
 
-Betamon
+Bakumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bakumon/back.png)  - 
 
-Modokibetamon
+Betamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/betamon/back.png)  - 
 
-Candmon
+Modokibetamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/modokibetamon/back.png)  - 
 
-Chuumon
+Candmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/candmon/back.png)  - 
 
-Elecmon
+Chuumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/chuumon/back.png)  - 
 
-Floramon
+Elecmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/elecmon/back.png)  - 
 
-Gabumon
+Floramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/floramon/back.png)  - 
 
-Psychemon
+Gabumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gabumon/back.png)  - 
 
-Ganimon
+Psychemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/psychemon/back.png)  - 
 
-Gazimon
+Ganimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/ganimon/back.png)  - 
 
-Gizamon
+Gazimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gazimon/back.png)  - 
 
-Goblimon
+Gizamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gizamon/back.png)  - 
 
-Shamamon
+Goblimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/goblimon/back.png)  - 
 
-Snowgoblimon
+Shamamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/shamamon/back.png)  - 
 
-Gomamon
+Snowgoblimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/snowgoblimon/back.png)  - 
 
-Gotsumon
+Gomamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gomamon/back.png)  - 
 
-Hagurumon
+Gotsumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gotsumon/back.png)  - 
 
-Kokuwamon
+Hagurumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/hagurumon/back.png)  - 
 
-Kunemon
+Kokuwamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kokuwamon/back.png)  - 
 
-Dokunemon
+Kunemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kunemon/back.png)  - 
 
-Mushmon
+Dokunemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/dokunemon/back.png)  - 
 
-Otamamon
+Mushmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mushmon/back.png)  - 
 
-Palmon
+Otamamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/otamamon/back.png)  - 
 
-Alraumon
+Palmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/palmon/back.png)  - 
 
-Patamon
+Alraumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/alraumon/back.png)  - 
 
-Tsukaimon
+Patamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/patamon/back.png)  - 
 
-Penmon
+Tsukaimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tsukaimon/back.png)  - 
 
-Muchomon
+Penmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/penmon/back.png)  - 
 
-Picodevimon
+Muchomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/muchomon/back.png)  - 
 
-Piyomon
+Picodevimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/picodevimon/back.png)  - 
 
-Plotmon
+Piyomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/piyomon/back.png)  - 
 
-Shakomon
+Plotmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/plotmon/back.png)  - 
 
-Tentomon
+Shakomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/shakomon/back.png)  - 
 
-Toyagumon
+Tentomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tentomon/back.png)  - 
 
-Clearagumon
+Toyagumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/toyagumon/back.png)  - 
 
-Bun
+Clearagumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/clearagumon/back.png)  - 
+
+Bun - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bun/back.png)  - 
+
 //stage 4 -------------------------------
-Airdramon
 
-Angemon
+Airdramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/airdramon/back.png)  - 
 
-Pidmon
+Angemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/angemon/back.png)  - 
 
-Bakemon
+Pidmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pidmon/back.png)  - 
 
-Soulmon
+Bakemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bakemon/back.png)  - 
 
-Birdramon
+Soulmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/soulmon/back.png)  - 
 
-Saberdramon
+Birdramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/birdramon/back.png)  - 
 
-Centarumon
+Saberdramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/saberdramon/back.png)  - 
 
-Clockmon
+Centarumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/centarumon/back.png)  - 
 
-Coelamon
+Clockmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/clockmon/back.png)  - 
 
-Cyclomon
+Coelamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/coelamon/back.png)  - 
 
-Darktyrannomon
+Cyclomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/cyclomon/back.png)  - 
 
-Deltamon
+Darktyrannomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/darktyrannomon/back.png)  - 
 
-Devidramon
+Deltamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/deltamon/back.png)  - 
 
-Devimon
+Devidramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/devidramon/back.png)  - 
 
-Icedevimon
+Devimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/devimon/back.png)  - 
 
-Dokugumon
+Icedevimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/icedevimon/back.png)  - 
 
-Drimogemon
+Dokugumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/dokugumon/back.png)  - 
 
-Nisedrimogemon
+Drimogemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/drimogemon/back.png)  - 
 
-Ebidramon
+Nisedrimogemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/nisedrimogemon/back.png)  - 
 
-Evilmon
+Ebidramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/ebidramon/back.png)  - 
 
-Flarelizarmon
+Evilmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/evilmon/back.png)  - 
 
-Darklizarmon
+Flarelizarmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/flarelizarmon/back.png)  - 
 
-Flymon
+Darklizarmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/darklizarmon/back.png)  - 
 
-Garurumon
+Flymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/flymon/back.png)  - 
 
-Gururumon
+Garurumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/garurumon/back.png)  - 
 
-Gekomon
+Gururumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gururumon/back.png)  - 
 
-Gesomon
+Gekomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gekomon/back.png)  - 
 
-Gokimon
+Gesomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gesomon/back.png)  - 
 
-Golemon
+Gokimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gokimon/back.png)  - 
 
-Gorimon
+Golemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/golemon/back.png)  - 
 
-Greymon
+Gorimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gorimon/back.png)  - 
 
-Guardromon
+Greymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/greymon/back.png)  - 
 
-Hanumon
+Guardromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/guardromon/back.png)  - 
 
-Icemon
+Hanumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/hanumon/back.png)  - 
 
-Igamon
+Icemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/icemon/back.png)  - 
 
-Ikkakumon
+Igamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/igamon/back.png)  - 
 
-Kabuterimon
+Ikkakumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/ikkakumon/back.png)  - 
 
-Karatukinumemon
+Kabuterimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kabuterimon/back.png)  - 
 
-Kiwimon
+Karatukinumemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/karatukinumemon/back.png)  - 
 
-Kokatorimon
+Kiwimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kiwimon/back.png)  - 
 
-Akatorimon
+Kokatorimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kokatorimon/back.png)  - 
 
-Kuwagamon
+Akatorimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/akatorimon/back.png)  - 
 
-Leomon
+Kuwagamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kuwagamon/back.png)  - 
 
-Mechanorimon
+Leomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/leomon/back.png)  - 
 
-Meramon
+Mechanorimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mechanorimon/back.png)  - 
 
-Minotaurmon
+Meramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/meramon/back.png)  - 
 
-Mojyamon
+Minotaurmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/minotaurmon/back.png)  - 
 
-Junglemojyamon
+Mojyamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mojyamon/back.png)  - 
 
-Mon
-ochromon
+Junglemojyamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/junglemojyamon/back.png)  - 
 
-Musyamon
+Monochromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/monochromon/back.png)  - 
 
-Nanimon
+Musyamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/musyamon/back.png)  - 
 
-Numemon
+Nanimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/nanimon/back.png)  - 
 
-Geremon
+Numemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/numemon/back.png)  - 
 
-Octomon
+Geremon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/geremon/back.png)  - 
 
-Ogremon
+Octomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/octomon/back.png)  - 
 
-Fugamon
+Ogremon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/ogremon/back.png)  - 
 
-Hyogamon
+Fugamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/fugamon/back.png)  - 
 
-Raremon
+Hyogamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/hyogamon/back.png)  - 
 
-Revolmon
+Raremon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/raremon/back.png)  - 
 
-Rukamon
+Revolmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/revolmon/back.png)  - 
 
-Seadramon
+Rukamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/rukamon/back.png)  - 
 
-Shellmon
+Seadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/seadramon/back.png)  - 
 
-Morishellmon
+Shellmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/shellmon/back.png)  - 
 
-Snimon
+Morishellmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/moreishellmon/back.png)  - 
 
-Starmon
+Snimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/snimon/back.png)  - 
 
-Sukamon
+Starmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/starmon/back.png)  - 
 
-Platinumsukamon
+Sukamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/sukamon/back.png)  - 
 
-Tailmon
+Platinumsukamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/platinumsukamon/back.png)  - 
 
-Tankmon
+Tailmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tailmon/back.png)  - 
 
-Thunderballmon
+Tankmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tankmon/back.png)  - 
 
-Togemon
+Thunderballmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/thunderballmon/back.png)  - 
 
-Tortomon
+Togemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/togemon/back.png)  - 
 
-Tuskmon
+Tortomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tortomon/back.png)  - 
 
-Tyrannomon
+Tuskmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tuskmon/back.png)  - 
 
-Unimon
+Tyrannomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tyrannomon/back.png)  - 
 
-Shimaunimon
+Unimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/unimon/back.png)  - 
 
-Veedramon
+Shimaunimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/shimaunimon/back.png)  - 
 
-Vegimon
+Veedramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/veedramon/back.png)  - 
 
-Zassoumon
+Vegimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/vegimon/back.png)  - 
 
-Redvegimon
+Zassoumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/zassoumon/back.png)  - 
 
-Whamon
-_adult
-Wizarmon
+Redvegimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/redvegimon/back.png)  - 
 
-Woodmon
+Whamon_adult - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/whamon_adult/back.png)  - 
 
-Yanmamon
+Wizarmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/wizarmon/back.png)  - 
 
-Sandyanmamon
+Woodmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/woodmon/back.png)  - 
 
-Yukidarumon
+Yanmamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/yanmamon/back.png)  - 
 
-Tsuchidarumon
+Sandyanmamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/sandyanmamon/back.png)  - 
+
+Yukidarumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/yukidarumon/back.png)  - 
+
+Tsuchidarumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tsuchidarumon/back.png)  - 
 
 //stage 5 ------------------------------------------
-Aeroveedramon
 
-Andromon
+Aeroveedramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/aeroveedramon/back.png)  - 
 
-Angewomon
+Andromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/andromon/back.png)  - 
 
-Anomalocarimon
+Angewomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/angewomon/back.png)  - 
 
-Asuramon
+Anomalocarimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/anomalocarimon/back.png)  - 
 
-Atlurkabuterimon
-r
-Atlurkabuterimon
-b
-Bigmamemon
+Asuramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/asuramon/back.png)  - 
 
-Blossomon
+Atlurkabuterimon_r - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/atlurkabuterimon_r/back.png)  - 
 
-Bluemeramon
+Atlurkabuterimon_b - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/atlurkabuterimon_b/back.png)  - 
 
-Brachimon
+Bigmamemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bigmamemon/back.png)  - 
 
-Chimairamon
+Blossomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/blossomon/back.png)  - 
 
-Cyberdramon
+Bluemeramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/bluemeramon/back.png)  - 
 
-Dagomon
+Brachimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/brachimon/back.png)  - 
 
-Deathmeramon
+Chimairamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/chimairamon/back.png)  - 
 
-Delumon
+Cyberdramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/cyberdramon/back.png)  - 
 
-Digitamamon
+Dagomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/dagomon/back.png)  - 
 
-Etemon
+Deathmeramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/deathmeramon/back.png)  - 
 
-Extyrannomon
+Delumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/delumon/back.png)  - 
 
-Garudamon
+Digitamamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/digitamamon/back.png)  - 
 
-Gerbemon
+Etemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/etemon/back.png)  - 
 
-Gigadramon
+Extyrannomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/extyrannomon/back.png)  - 
 
-Giromon
+Garudamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/garudamon/back.png)  - 
 
-Tekkamon
+Gerbemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gerbemon/back.png)  - 
 
-Hangyomon
+Gigadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/gigadramon/back.png)  - 
 
-Holyangemon
+Giromon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/giromon/back.png)  - 
 
-Insekimon
+Tekkamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tekkamon/back.png)  - 
 
-Jyagamon
+Hangyomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/hangyomon/back.png)  - 
 
-Jyureimon
+Holyangemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/holyangemon/back.png)  - 
 
-Knightmon
+Insekimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/insekimon/back.png)  - 
 
-Ladydevimon
+Jyagamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/jyagamon/back.png)  - 
 
-Lilimon
+Jyureimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/jyureimon/back.png)  - 
 
-Mamemon
+Knightmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/knightmon/back.png)  - 
 
-Mammon
+Ladydevimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/ladydevimon/back.png)  - 
 
-Marinedevimon
+Lilimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/lilimon/back.png)  - 
 
-Mastertyrannomon
+Mamemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mamemon/back.png)  - 
 
-Megadramon
+Mammon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mammon/back.png)  - 
 
-Megaseadramon
+Marinedevimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/marinedevimon/back.png)  - 
 
-Waruseadramon
+Mastertyrannomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mastertyrannomon/back.png)  - 
 
-Metalgreymon
+Megadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/megadramon/back.png)  - 
 
-Metalgreymon
-v
-Metalmamemon
+Megaseadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/megaseadramon/back.png)  - 
 
-Metaltyrannomon
+Waruseadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/waruseadramon/back.png)  - 
 
-Mon
-zaemon
+Metalgreymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalgreymon/back.png)  - 
 
-Mummymon
+Metalgreymon_V - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalgreymonv/back.png)  - 
 
-Nanomon
+Metalmamemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalmamemon/back.png)  - 
 
-Okuwamon
+Metaltyrannomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metaltyrannomon/back.png)  - 
 
-Orochimon
+Monzaemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/monzaemon/back.png)  - 
 
-Panjyamon
+Mummymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mummymon/back.png)  - 
 
-Parrotmon
+Nanomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/nanomon/back.png)  - 
 
-Phantomon
+Okuwamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/okuwamon/back.png)  - 
 
-Piccolomon
+Orochimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/orochimon/back.png)  - 
 
-Pumpmon
+Panjyamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/panjyamon/back.png)  - 
 
-Skullgreymon
+Parrotmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/parrotmon/back.png)  - 
 
-Skullsatamon
+Phantomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/phantomon/back.png)  - 
 
-Tonosamagekomon
+Piccolomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/piccolomon/back.png)  - 
 
-Triceramon
+Pumpmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pumpmon/back.png)  - 
 
-Vadermon
+Skullgreymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/skullgreymon/back.png)  - 
 
-Vamdemon
+Skullsatamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/skullsatamon/back.png)  - 
 
-Vermilimon
+Tonosamagekomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/tonosamagekomon/back.png)  - 
 
-Warumon
-zaemon
+Triceramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/triceramon/back.png)  - 
 
-Weregarurumon
+Vadermon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/vadermon/back.png)  - 
 
-Whamon
-_perfect
-Zudomon
+Vamdemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/vamdemon/back.png)  - 
+
+Vermilimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/vermilimon/back.png)  - 
+
+Warumonzaemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/warumonzaemon/back.png)  - 
+
+Weregarurumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/weregarurumon/back.png)  - 
+
+Whamon_perfect - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/whamon_perfect/back.png)  - 
+
+Zudomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/zudomon/back.png)  - 
 
 //stage 6 and above ----------------------------------------
-Apocalymon
 
-Babamon
+Apocalymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/apocalymon/back.png)  - 
 
-Boltmon
+Babamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/babamon/back.png)  - 
 
-Demon
+Boltmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/boltmon/back.png)  - 
 
-Devitamamon
+Demon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/demon/back.png)  - 
 
-Diablomon
+Devitamamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/devitamamon/back.png)  - 
 
-Goddramon
+Diablomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/diablomon/back.png)  - 
 
-Griffomon
+Goddramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/goddramon/back.png)  - 
 
-Heraklekabuterimon
+Griffomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/griffomon/back.png)  - 
 
-Holydramon
+Heraklekabuterimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/heraklekabuterimon/back.png)  - 
 
-Hououmon
+Holydramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/holydramon/back.png)  - 
 
-Jijimon
+Hououmon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/hououmon/back.png)  - 
 
-Kingetemon
+Jijimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/jijimon/back.png)  - 
 
-Marineangemon
+Kingetemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/kingetemon/back.png)  - 
 
-Metaletemon
+Marineangemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/marineangemon/back.png)  - 
 
-Metalgarurumon
+Metaletemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metaletemon/back.png)  - 
 
-Metalseadramon
+Metalgarurumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalgarurumon/back.png)  - 
 
-Millenniummon
+Metalseadramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/metalseadramon/back.png)  - 
 
-Mugendramon
+Millenniummon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/millenniummon/back.png)  - 
 
-Omegamon
+Mugendramon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/mugendramon/back.png)  - 
 
-Piemon
+Omegamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/omegamon/back.png)  - 
 
-Pinocchimon
+Piemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/piemon/back.png)  - 
 
-Plesiomon
+Pinocchimon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pinocchimon/back.png)  - 
 
-Pukumon
+Plesiomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/plesiomon/back.png)  - 
 
-Rosemon
+Pukumon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/pukumon/back.png)  - 
 
-Saberleomon
+Rosemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/rosemon/back.png)  - 
 
-Skullmammon
+Saberleomon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/saberleomon/back.png)  - 
 
-Venomvamdemon
+Skullmammon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/skullmammon/back.png)  - 
 
-Wargreymon
+Venomvamdemon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/venomvamdemon/back.png)  - 
 
-Zanbamon
+Wargreymon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/wargreymon/back.png)  - 
+
+Zanbamon - ![sprite](https://github.com/e-ReadMe/pokeemerald-expansion_Project_ReLoad/blob/master/graphics/pokemon/digimon/1997_1999/zanbamon/back.png)  - 
 
